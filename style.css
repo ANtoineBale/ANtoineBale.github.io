@@ -9795,3 +9795,65 @@ body.dark #confirmation.is-error { color: #fdba74; background: rgba(253, 186, 11
   .confirmation-check path { animation: none; stroke-dashoffset: 0; }
   .contact-availability::before { animation: none; }
 }
+
+/* ---- Idle Host Tycoon : carte projet, logos, visuels et sommaire en 7 étapes ---- */
+.pvc-banner--idle {
+  background: linear-gradient(135deg, #0f5f86 0%, #1b8fc4 100%);
+}
+
+@media (hover: none) {
+  .pvc-preview--idle { object-position: center 72%; }
+}
+
+.exp-logo-wrap--idle {
+  padding: 6px;
+  background: rgba(27, 143, 196, 0.10);
+  border-color: rgba(27, 143, 196, 0.24);
+}
+
+.exp-logo-wrap--idle img { border-radius: 10px; }
+
+@media (min-width: 721px) {
+  .stats-grid--trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.exp-brand-logo--idle { padding: 0; }
+
+.idle-banniere {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 18px;
+  border-radius: 18px;
+}
+
+.exp-visual--idle {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+body[data-page="experiences"] .exp-toc-grid {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+body[data-page="experiences"] .exp-toc-grid > li:nth-child(6) { --toc-color: #1b8fc4; --toc-rgb: 27, 143, 196; }
+body[data-page="experiences"] .exp-toc-grid > li:nth-child(7) { --toc-color: #6b7280; --toc-rgb: 107, 114, 128; }
+
+@media (max-width: 1100px) {
+  body[data-page="experiences"] .exp-toc-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  body[data-page="experiences"] .exp-toc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  body[data-page="experiences"] .exp-toc-grid {
+    grid-template-columns: 1fr;
+  }
+}
